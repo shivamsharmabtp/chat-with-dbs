@@ -1,0 +1,11 @@
+
+To discuss:
+
+[x] main app idea
+[x] memory architecture
+[ ] agent architecture
+    [ ] main agent
+    [ ] fittness, nutrition, dieticia, mental health wellness,..
+[ ] final app architecture
+[ ] name
+[ ] ui design
